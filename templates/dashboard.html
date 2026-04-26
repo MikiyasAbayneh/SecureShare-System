@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard | SecureShare System{% endblock %}
+
+{% block content %}
+<section class="stack">
+    <div class="section-heading">
+        <p class="eyebrow">Dashboard</p>
+        <h1>Welcome, {{ username }}</h1>
+        <p class="muted">Use the links below to upload files, browse your stored files, or safely sign out.</p>
+    </div>
+
+    <div class="action-grid">
+        <a class="action-card" href="{{ url_for('upload') }}">
+            <h2>Upload File</h2>
+            <p>Select an approved file and send it to your secure storage.</p>
+        </a>
+        <a class="action-card" href="{{ url_for('list_files') }}">
+            <h2>View Files</h2>
+            <p>See every file linked to your account and download them on demand.</p>
+        </a>
+        <form class="action-card logout-card" method="post" action="{{ url_for('logout') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <h2>Logout</h2>
+            <p>End the current session and return to the login page.</p>
+            <button type="submit" class="button">Logout</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

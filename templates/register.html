@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Register | SecureShare System{% endblock %}
+
+{% block content %}
+<section class="auth-shell card stack">
+    <div class="section-heading">
+        <p class="eyebrow">New Account</p>
+        <h1>Register</h1>
+        <p class="muted">Create a username and strong password to access the protected file system.</p>
+    </div>
+    <form method="post" action="{{ url_for('register') }}" class="stack" novalidate>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="field">
+            <label for="username">Username</label>
+            <input
+                id="username"
+                name="username"
+                type="text"
+                maxlength="32"
+                autocomplete="username"
+                value="{{ request.form.get('username', '') }}"
+                required
+            >
+        </div>
+        <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" minlength="12" autocomplete="new-password" required>
+        </div>
+        <p class="muted">Password must be at least 12 characters and include upper/lowercase letters, a number, and a special character.</p>
+        <button type="submit" class="button">Register</button>
+    </form>
+    <p class="muted">Already registered? <a href="{{ url_for('login') }}">Sign in here</a>.</p>
+</section>
+{% endblock %}

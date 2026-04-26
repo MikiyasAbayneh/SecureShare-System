@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Login | SecureShare System{% endblock %}
+
+{% block content %}
+<section class="auth-shell card stack">
+    <div class="section-heading">
+        <p class="eyebrow">Account Access</p>
+        <h1>Login</h1>
+        <p class="muted">Use your account credentials to access secure uploads and private file downloads.</p>
+    </div>
+    <form method="post" action="{{ url_for('login') }}" class="stack" novalidate>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="field">
+            <label for="username">Username</label>
+            <input
+                id="username"
+                name="username"
+                type="text"
+                maxlength="32"
+                autocomplete="username"
+                value="{{ request.form.get('username', '') }}"
+                required
+            >
+        </div>
+        <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="button">Login</button>
+    </form>
+    <p class="muted">Need an account? <a href="{{ url_for('register') }}">Create one</a>.</p>
+</section>
+{% endblock %}

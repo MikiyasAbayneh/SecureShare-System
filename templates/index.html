@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Home | SecureShare System{% endblock %}
+
+{% block content %}
+<section class="hero stack">
+    <p class="eyebrow">SecureShare System</p>
+    <h1>A trusted space to share your files with confidence.</h1>
+    <p class="muted">Register, sign in, upload approved files, and download only the files connected to your account.</p>
+    <div class="hero-actions">
+        {% if current_user.is_authenticated %}
+        <a class="button" href="{{ url_for('dashboard') }}">Open Dashboard</a>
+        <a class="button button-secondary" href="{{ url_for('list_files') }}">View Files</a>
+        {% else %}
+        <a class="button" href="{{ url_for('login') }}">Login</a>
+        <a class="button button-secondary" href="{{ url_for('register') }}">Register</a>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

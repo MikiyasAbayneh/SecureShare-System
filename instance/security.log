@@ -1,0 +1,102 @@
+2026-04-04 23:38:14,037 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-04 23:54:15,710 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:08:55,998 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:09:13,975 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:09:14,150 INFO event=registration_success user_id=1 username=user_71a4f666 ip=127.0.0.1
+2026-04-06 10:09:14,285 INFO event=login_success user_id=1 username=user_71a4f666 ip=127.0.0.1
+2026-04-06 10:09:14,321 INFO event=file_upload_success user_id=1 ip=127.0.0.1 file_id=1 filename=notes.txt
+2026-04-06 10:14:24,825 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:20:03,136 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:24:02,594 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:24:02,849 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:24:03,048 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:26:07,399 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:27:15,654 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:28:33,063 INFO event=registration_success user_id=2 username=mike ip=127.0.0.1
+2026-04-06 10:28:39,622 WARNING event=login_failure user_id=anonymous username=mike ip=127.0.0.1 reason=invalid_credentials
+2026-04-06 10:28:46,258 WARNING event=login_failure user_id=anonymous username=mike ip=127.0.0.1 reason=invalid_credentials
+2026-04-06 10:28:48,523 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-06 10:31:03,784 WARNING event=file_upload_rejected user_id=2 ip=127.0.0.1 filename=missing reason=Please choose a file to upload.
+2026-04-06 10:55:17,893 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 10:56:01,922 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-06 10:56:10,728 INFO event=logout user_id=2 username=mike ip=127.0.0.1
+2026-04-06 10:56:17,951 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-06 10:56:51,661 INFO event=file_upload_success user_id=2 ip=127.0.0.1 file_id=2 filename=linux__fundamental__cert.pdf
+2026-04-06 10:57:01,918 INFO event=file_download_success user_id=2 ip=127.0.0.1 file_id=2 filename=linux__fundamental__cert.pdf
+2026-04-06 10:57:54,426 INFO event=logout user_id=2 username=mike ip=127.0.0.1
+2026-04-06 11:00:25,594 INFO event=registration_success user_id=3 username=mmmm ip=127.0.0.1
+2026-04-06 11:00:46,845 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-06 11:00:57,851 INFO event=logout user_id=2 username=mike ip=127.0.0.1
+2026-04-06 11:01:07,345 INFO event=login_success user_id=3 username=mmmm ip=127.0.0.1
+2026-04-06 11:01:14,312 INFO event=logout user_id=3 username=mmmm ip=127.0.0.1
+2026-04-06 11:02:09,032 WARNING event=login_failure user_id=anonymous username=mike ip=127.0.0.1 reason=invalid_credentials
+2026-04-06 11:02:15,110 WARNING event=login_failure user_id=anonymous username=mike ip=127.0.0.1 reason=invalid_credentials
+2026-04-06 11:02:18,003 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-06 11:02:20,609 INFO event=logout user_id=2 username=mike ip=127.0.0.1
+2026-04-06 11:02:39,232 WARNING event=login_failure user_id=anonymous username=mike ip=127.0.0.1 reason=invalid_credentials
+2026-04-06 11:02:41,599 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-06 11:02:46,461 INFO event=logout user_id=2 username=mike ip=127.0.0.1
+2026-04-06 11:02:52,118 WARNING event=rate_limit_triggered user_id=unknown ip=127.0.0.1 path=/login
+2026-04-06 11:10:48,945 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 11:13:01,206 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 11:40:25,815 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-06 11:40:26,250 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-08 22:32:07,276 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-08 22:32:07,455 INFO event=registration_success user_id=4 username=phase4_u1_6ea26f50 ip=127.0.0.1
+2026-04-08 22:32:07,602 INFO event=registration_success user_id=5 username=phase4_u2_951bedd8 ip=127.0.0.1
+2026-04-08 22:32:38,455 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-08 22:32:38,647 INFO event=registration_success user_id=6 username=phase4_u1_eec2ab9f ip=127.0.0.1
+2026-04-08 22:32:38,807 INFO event=registration_success user_id=7 username=phase4_u2_cf2c4f6f ip=127.0.0.1
+2026-04-08 22:32:39,001 WARNING event=login_failure user_id=anonymous username=phase4_u1_eec2ab9f ip=127.0.0.1 reason=invalid_credentials
+2026-04-08 22:32:39,011 WARNING event=login_failure user_id=anonymous username=' OR '1'='1 ip=127.0.0.1 reason=input_validation
+2026-04-08 22:32:39,174 WARNING event=login_failure user_id=anonymous username=phase4_u1_eec2ab9f ip=127.0.0.1 reason=invalid_credentials
+2026-04-08 22:32:39,319 WARNING event=login_failure user_id=anonymous username=phase4_u1_eec2ab9f ip=127.0.0.1 reason=invalid_credentials
+2026-04-08 22:32:39,469 WARNING event=login_failure user_id=anonymous username=phase4_u1_eec2ab9f ip=127.0.0.1 reason=invalid_credentials
+2026-04-08 22:32:39,477 WARNING event=rate_limit_triggered user_id=unknown ip=127.0.0.1 path=/login
+2026-04-08 22:32:39,486 WARNING event=rate_limit_triggered user_id=unknown ip=127.0.0.1 path=/login
+2026-04-08 22:32:39,491 WARNING event=rate_limit_triggered user_id=unknown ip=127.0.0.1 path=/login
+2026-04-08 22:32:39,496 WARNING event=rate_limit_triggered user_id=unknown ip=127.0.0.1 path=/login
+2026-04-08 22:32:39,511 WARNING event=rate_limit_triggered user_id=unknown ip=127.0.0.1 path=/login
+2026-04-08 22:32:39,521 WARNING event=rate_limit_triggered user_id=unknown ip=127.0.0.1 path=/login
+2026-04-08 22:33:19,087 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-08 22:33:19,251 INFO event=registration_success user_id=8 username=phase4_u1_e0c0e69e ip=10.0.0.11
+2026-04-08 22:33:19,420 INFO event=registration_success user_id=9 username=phase4_u2_c702cbe4 ip=10.0.0.12
+2026-04-08 22:33:19,564 WARNING event=login_failure user_id=anonymous username=phase4_u1_e0c0e69e ip=10.0.0.66 reason=invalid_credentials
+2026-04-08 22:33:19,571 WARNING event=login_failure user_id=anonymous username=' OR '1'='1 ip=10.0.0.66 reason=input_validation
+2026-04-08 22:33:19,728 WARNING event=login_failure user_id=anonymous username=phase4_u1_e0c0e69e ip=10.0.0.66 reason=invalid_credentials
+2026-04-08 22:33:19,876 WARNING event=login_failure user_id=anonymous username=phase4_u1_e0c0e69e ip=10.0.0.66 reason=invalid_credentials
+2026-04-08 22:33:20,049 WARNING event=login_failure user_id=anonymous username=phase4_u1_e0c0e69e ip=10.0.0.66 reason=invalid_credentials
+2026-04-08 22:33:20,054 WARNING event=rate_limit_triggered user_id=unknown ip=10.0.0.66 path=/login
+2026-04-08 22:33:20,058 WARNING event=rate_limit_triggered user_id=unknown ip=10.0.0.66 path=/login
+2026-04-08 22:33:20,062 WARNING event=rate_limit_triggered user_id=unknown ip=10.0.0.66 path=/login
+2026-04-08 22:33:20,211 INFO event=login_success user_id=8 username=phase4_u1_e0c0e69e ip=10.0.0.11
+2026-04-08 22:33:20,339 INFO event=login_success user_id=9 username=phase4_u2_c702cbe4 ip=10.0.0.12
+2026-04-08 22:33:20,366 INFO event=file_upload_success user_id=8 ip=10.0.0.11 file_id=3 filename=report.txt
+2026-04-08 22:33:20,378 WARNING event=file_download_denied user_id=9 ip=10.0.0.12 file_id=3 owner_id=8
+2026-04-08 22:33:20,380 INFO event=file_download_success user_id=8 ip=10.0.0.11 file_id=3 filename=report.txt
+2026-04-08 22:33:20,392 WARNING event=file_upload_rejected user_id=8 ip=10.0.0.11 filename=payload.exe reason=That file type is not permitted.
+2026-04-08 22:33:20,406 INFO event=file_upload_success user_id=8 ip=10.0.0.11 file_id=4 filename=payload.txt
+2026-04-08 22:33:20,435 WARNING event=file_upload_rejected user_id=8 ip=10.0.0.11 filename=scriptalert reason=Uploaded files must include a valid filename and extension.
+2026-04-08 22:33:20,449 INFO event=logout user_id=8 username=phase4_u1_e0c0e69e ip=10.0.0.11
+2026-04-08 22:33:36,849 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-08 22:33:37,052 INFO event=registration_success user_id=10 username=tmp_7bf35463 ip=10.0.0.80
+2026-04-08 22:33:37,222 INFO event=login_success user_id=10 username=tmp_7bf35463 ip=10.0.0.80
+2026-04-08 22:33:37,261 INFO event=file_upload_success user_id=10 ip=10.0.0.80 file_id=5 filename=payload.txt
+2026-04-08 22:33:37,288 WARNING event=file_upload_rejected user_id=10 ip=10.0.0.80 filename=scriptalert reason=Uploaded files must include a valid filename and extension.
+2026-04-08 22:33:51,284 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-08 22:33:51,515 INFO event=registration_success user_id=11 username=tmp_e4593b3b ip=10.0.0.81
+2026-04-08 22:33:51,669 INFO event=login_success user_id=11 username=tmp_e4593b3b ip=10.0.0.81
+2026-04-08 22:33:51,687 WARNING event=file_upload_rejected user_id=11 ip=10.0.0.81 filename=scriptalert reason=Uploaded files must include a valid filename and extension.
+2026-04-08 22:34:05,290 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-08 22:34:05,461 INFO event=registration_success user_id=12 username=tmp_cb75532a ip=10.0.0.82
+2026-04-08 22:34:05,608 INFO event=login_success user_id=12 username=tmp_cb75532a ip=10.0.0.82
+2026-04-08 22:34:05,626 WARNING event=file_upload_rejected user_id=12 ip=10.0.0.82 filename=scriptalert reason=Uploaded files must include a valid filename and extension.
+2026-04-26 21:56:20,995 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-26 21:57:00,981 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-26 21:57:16,152 WARNING event=file_download_missing_blob user_id=2 ip=127.0.0.1 file_id=2
+2026-04-26 22:05:24,889 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-26 22:05:35,499 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-26 22:06:04,364 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-26 22:13:20,669 WARNING event=missing_secret_key user_id=system detail=ephemeral_secret_key_generated
+2026-04-26 22:13:45,824 INFO event=login_success user_id=2 username=mike ip=127.0.0.1
+2026-04-26 22:13:48,311 INFO event=logout user_id=2 username=mike ip=127.0.0.1

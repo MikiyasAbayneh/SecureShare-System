@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Upload | SecureShare System{% endblock %}
+
+{% block content %}
+<section class="auth-shell card stack">
+    <div class="section-heading">
+        <p class="eyebrow">Secure Storage</p>
+        <h1>Upload a File</h1>
+        <p class="muted">Allowed file types: {{ allowed_extensions | join(", ") }}. Maximum size: 5 MB.</p>
+    </div>
+    <form method="post" action="{{ url_for('upload') }}" enctype="multipart/form-data" class="stack" novalidate>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="field">
+            <label for="file">Choose file</label>
+            <input id="file" name="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.txt" required>
+        </div>
+        <button type="submit" class="button">Upload</button>
+    </form>
+    <a class="text-link" href="{{ url_for('list_files') }}">View uploaded files</a>
+</section>
+{% endblock %}

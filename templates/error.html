@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Error | SecureShare System{% endblock %}
+
+{% block content %}
+<section class="card stack">
+    <p class="eyebrow">Something Went Wrong</p>
+    <h1>Request Blocked</h1>
+    <p class="muted">{{ message }}</p>
+    <a class="button" href="{{ url_for('index') }}">Back Home</a>
+</section>
+{% endblock %}
